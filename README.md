@@ -55,7 +55,7 @@ python -m venv .venv
 # macOS / Linux
 source .venv/bin/activate
 
-pip install playwright pytest pytest-playwright pytest-bdd pytest-xdist pytest-check allure-pytest
+pip install -r requirements.txt
 playwright install
 ```
 
